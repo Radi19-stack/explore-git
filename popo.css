@@ -1,171 +1,100 @@
-/* ১. সাধারণ রিসেট ও মূল পেজের ব্যাকগ্রাউন্ড */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-body {
-    background-color: #fdf8f3;
-    color: #1e1e1e;
-    font-family: sans-serif;
+.color {
+    color: #FD6E0A;
 }
 
-/* ২. শুধু প্রথম অংশের (Header + Hero) ব্যাকগ্রাউন্ড ইমেজ */
-.top-area {
-    background-image: url("./mistimukh-cafe-resources/images/header_bg.png");
+
+body {
+    background-color: #fdf8f3;
+    
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
+    max-width: 1280px;
+ 
 
-}
-
-.side-text {
-    position: absolute;
-    left: 24px;
-    top: 58%;
-    transform: translateY(-50%);
-    height: auto;
-    max-width: none;
-}
-
-/* ৩. হেডার ডিজাইন ও নিচের চিকন দাগ */
-header {
-    max-width: 1140px;
-    margin: 0 auto;
-    padding: 20px 24px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    border-bottom: 1px solid #f2dfd0;
-    min-height: 100 vh;
 }
 
 .logo {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-}
-
-.logo h1 {
+    color: black;
     font-size: 28px;
-    color: #1e1e1e;
+    font-weight: bold;
+
 }
 
-.logo h1 span {
-    color: #f96b00;
-}
-
+header,
 .links {
     display: flex;
+    justify-content: space-between;
+    gap: 28px;
     align-items: center;
-    gap: 24px;
-}
-
-.links a {
-    text-decoration: none;
-    color: #222222;
-    font-size: 15px;
-    font-weight: 500;
-}
-
-/* ৪. বাটন ডিজাইন */
-.btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    background-color: #f96b00;
-    color: #ffffff;
-    text-decoration: none;
-    padding: 10px 20px;
-    border-radius: 8px;
-    font-size: 15px;
+    font-size: 16px;
+    color: black;
     font-weight: 600;
 }
 
-.btn-outline {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    background-color: #ffffff;
-    color: #f96b00;
-    border: 1.5px solid #f96b00;
-    text-decoration: none;
-    padding: 9px 19px;
-    border-radius: 8px;
-    font-size: 15px;
-    font-weight: 600;
+.links,
+a {
+    color: black;
 }
 
-/* ৫. হিরো সেকশন (বামে লেখা ও ডানে ছবি) */
-.hero {
-    max-width: 1140px;
-    margin: 0 auto;
-    padding: 48px 24px;
+header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 40px;
-}
-
-.hero-text {
-    max-width: 520px;
-}
-
-.subtitle {
-    color: #f96b00;
-    font-size: 15px;
-    font-weight: 600;
-    margin-bottom: 12px;
-}
-
-.hero-text h2 {
-    font-size: 42px;
-    line-height: 1.25;
-    margin-bottom: 18px;
-}
-
-.hero-text h2 span {
-    color: #f96b00;
-}
-
-.description {
-    max-width: 460px;
-    color: #555555;
-    font-size: 15px;
-    line-height: 1.7;
-    margin-bottom: 28px;
-}
-
-.hero-buttons {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-}
-
-/* ৬. ডান পাশের ইমেজ সাইজ ঠিক রাখা */
-.hero-image {
-    max-width: 500px;
-    width: 100%;
-}
-
-.hero-image img {
-    width: 100%;
-    height: auto;
-    display: block;
-}
-
-/* ৭. পরবর্তী সেকশনের সাধারণ স্টাইল */
-.next-section {
-    max-width: 1140px;
+    max-width: 1100px;
     margin: 0 auto;
-    padding: 60px 24px;
+    padding: 18px 32px;
+    border-bottom: 1px solid #f96c0091;
+    background-image: url(./mistimukh-cafe-resources/images/header_bg.png);
+
+}
+
+header,
+div,
+a {
+    text-decoration: none;
+
+}
+
+.btn {
+    background-color: #f96b00;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+section {
     display: flex;
-    justify-content: center;
-    padding: 50px 60px;
-    background-color: #FFFFFF;
+    justify-content: space-between;
+    align-items: center;
 }
-.passage{
-    width: 526.19px;
-    height: 330.04px;
+
+h2 {
+    font-size: 51.2px;
 }
+
+p {
+    color: #666666;
+    font-size: 17.9px;
+    font-weight: bold;
+}
+
+.hero {
+   margin-left: 90px;
+   margin-right: 90px;
+    padding: 0 24px;
+    
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1140px;
+}
+

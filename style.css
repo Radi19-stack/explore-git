@@ -8,93 +8,91 @@
     color: #FD6E0A;
 }
 
-
-body {
-    background-color: #fdf8f3;
-    
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center;
-    max-width: 1280px;
- 
-
+header {
+    background-color: #faf4f1;
 }
 
-.logo {
-    color: black;
-    font-size: 28px;
-    font-weight: bold;
-
-}
-
-header,
-.links {
+.navbar {
     display: flex;
     justify-content: space-between;
-    gap: 28px;
     align-items: center;
-    font-size: 16px;
+    padding: 17.8px 90px;
+    font-size: 20px;
+    font-weight: bold;
+    border-bottom: 1px solid #fd6f0a1f;
+}
+
+.logobox {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 28px;
+}
+
+.menu,
+a {
+    text-decoration: none;
     color: black;
+    font-size: 13px;
     font-weight: 600;
 }
 
-.links,
-a {
-    color: black;
-}
-
-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    max-width: 1100px;
-    margin: 0 auto;
-    padding: 18px 32px;
-    border-bottom: 1px solid #f96c0091;
-    background-image: url(./mistimukh-cafe-resources/images/header_bg.png);
-
-}
-
-header,
-div,
-a {
-    text-decoration: none;
-
-}
-
 .btn {
-    background-color: #f96b00;
-    color: #ffffff;
-    border: none;
     padding: 10px 20px;
+    color: #FFFFFF;
+    background-color: #FD6E0A;
     border-radius: 8px;
-    font-size: 15px;
+    border: none;
     cursor: pointer;
 }
 
-section {
+.hero {
+    width: 576px;
+    margin: 60px 90px;
     display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
 
-h2 {
-    font-size: 51.2px;
+
 }
 
 p {
-    color: #666666;
-    font-size: 17.9px;
+    font-size: 14px;
+}
+
+.hero-text{
+    max-width: 560px;
+}
+
+.hero-text p {
+    line-height: 1.6;
+    margin-top: 14px;
+}
+
+.bld {
     font-weight: bold;
+    line-height: 1.6;
+    margin-top: 14px;
+    margin-bottom: 10px;
 }
 
-.hero {
-   margin-left: 90px;
-   margin-right: 90px;
-    padding: 0 24px;
-    
-    justify-content: space-between;
-    align-items: center;
-    max-width: 1140px;
+.text {
+    font-size: 50px;
 }
-
+.hero-text .btn2{
+    padding: 10px 20px;
+    border-radius: 8px;
+    border:1px solid #FD6E0A;
+    color: #FD6E0A;
+    background-color: #FFFFFF;
+    margin-top: 14px;
+    margin-bottom: 10px;
+}
+.hero-image{
+    width:484px;
+    height: 403.33px;
+}

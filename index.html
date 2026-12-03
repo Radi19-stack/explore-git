@@ -1,107 +1,60 @@
 <!DOCTYPE html>
-<html lang="bn">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>মিষ্টিমুখ ক্যাফে</title>
-    <link rel="stylesheet" href="popo.css">
+    <title>মিষ্টিমুখ</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="shortcut icon" href="./images/Container.png" type="image/x-icon">
 </head>
 
 <body>
-
-    <!-- শুধু প্রথম অংশের (Header + Hero) ব্যাকগ্রাউন্ড কন্টেইনার -->
-    <div class="top-area">
-        <img src="./mistimukh-cafe-resources/images/mistimukh-vertical.svg" alt="Mistimukh Cafe" class="side-text">
-        <header>
-            <div class="logo">
-                <img src="./mistimukh-cafe-resources/images/Container.png" alt="লোগো">
-                <h1>মিষ্টি<span>মুখ</span></h1>
+    <header>
+        <nav class="navbar">
+            <div class="logobox">
+                <img src="./images/Container.png" alt="logo">
+                <h2>মিষ্টি <span class="color">মুখ</span></h2>
             </div>
-
-            <nav class="links">
+            <div class="menu">
                 <a href="#">হোম</a>
                 <a href="#">আমাদের ঐতিহ্য</a>
                 <a href="#">স্পেশালিটি</a>
                 <a href="#">কম্বো অফার</a>
                 <a href="#">মূল্য তালিকা</a>
-                <a href="#" class="btn">টেবিল বুকিং</a>
-            </nav>
-        </header>
+                <button class="btn">টেবিল বুকিং</button>
+            </div>
 
-        <section class="hero">
-            <!-- বাম পাশের লেখা ও বাটন -->
+        </nav>
+        <div class="hero">
             <div class="hero-text">
-                <p class="subtitle">শতবর্ষের খাঁটি ঐতিহ্য ও আধুনিক ক্যাফে</p>
-                <h2>বগুড়ার সেরা মিষ্টি ও তাজা বেকারির <span>আনন্দ!</span></h2>
-                <p class="description">
-                    মাটির হাঁড়ির খাঁটি শাহী দই, জাফরানি রসমালাই আর সকালের ওভেন-ফ্রেশ কুকিজের সাথে এক কাপ গরম অ্যারাবিকা
-                    কফি। মিষ্টিমুখ ক্যাফেতে প্রতিটি ক্ষণ আনন্দময় ও মুখরোচক।
+                <p class="bld"><span class="color">শতবর্ষের খাঁটি ঐতিহ্য ও আধুনিক ক্যাফে</span></p>
+                <h2 class="text">
+                    বগুড়ার সেরা মিষ্টি ও
+                    <br>
+                    তাজা বেকারির <span class="color">আনন্দ!</span>
+                </h2>
+                <br>
+                <p>
+                    মাটির হাঁড়ির খাঁটি শাহী দই, জাফরানি রসমালাই আর সকালের ওভেন-ফ্রেশ কুকিজের
+                    সাথে এক কাপ গরম অ্যারাবিকা কফি। মিষ্টিমুখ ক্যাফেতে প্রতিটি ক্ষণ আনন্দময় ও
+                    মুখরোচক।
                 </p>
-
-                <div class="hero-buttons">
-                    <a href="#" class="btn">
-                        <img src="./mistimukh-cafe-resources/images/fork.png" alt="">
-                        মেন্যু দেখুন
-                    </a>
-                    <a href="#" class="btn-outline">
-                        <img src="./mistimukh-cafe-resources/images/calendar.png" alt="">
-                        টেবিল বুক করুন
-                    </a>
-                </div>
+                <br>
+                <button class="btn">মেন্যু দেখুন</button>
+                <button class="btn2">টেবিল বুক করুন</button>
             </div>
 
-            <!-- ডান পাশের খাবার প্লেটারের ছবি -->
             <div class="hero-image">
-                <img src="./mistimukh-cafe-resources/images/hero-platter.svg" alt="">
-            </div>
-        </section>
-    </div>
-    <div class="text 2">
-        <p>আমাদের ঐতিহ্য</p>
-        <h2>যে ভালোবাসায় তৈরি প্রতিটি মিষ্টি</h2>
 
-    </div>
+                <img src="./images/hero-platter.svg" alt="">
 
 
-    <section class="next-section">
-        <div class="passage">
-            <span>মাটির গন্ধ আর নির্ভেজাল স্বাদের ইতিহাস</span>
-            বগুড়ার ঐতিহ্যবাহী মিষ্টির গল্প শুধু রসনা তৃপ্তির নয়, এটি আমাদের সংস্কৃতির অহংকার।
-            ১৯৬০ সাল থেকে মিষ্টিমুখ পরিবারের সদস্যরা স্থানীয় খামারের শতভাগ খাঁটি দুধ আর
-            প্রাকৃতিক উপাদানে তৈরি করে আসছে এই শাহী দই ও ডেজার্ট।
-            আজকের আধুনিক মিষ্টিমুখ ক্যাফেতে আমরা সেই আদি ঐতিহ্যকে নিয়ে এসেছি নতুন
-            আঙ্গিকে—যেখানে আপনি পাবেন ঐতিহ্যবাহী মাটির হাঁড়ির স্বাদ আর আধুনিক ক্যাফের
-            প্রশান্ত পরিবেশ।
-            <br>
-            <button class="btn">আমাদের মিষ্টির তালিকা দেখুন</button>
-
-        </div>
-        <div class="container">
-            <div>
-                <h2>১০০% খাঁটি দেশি দুধ</h2>
-                প্রতিদিন ভোরে সংগৃহীত ফ্রেশ ঘন দুধের তৈরি ছানা ও সর।
-
-
-            </div>
-            <div>
-                <h2>ঐতিহ্যবাহী মাটির হাঁড়ি</h2>
-
-                কাঠের আগুনে ধীর আঁচে প্রস্তুত খাঁটি লাল শাহী দই।
-
-            </div>
-            <div>
-                <h2>জিরো কৃত্রিম প্রিজারভেটিভ</h2>
-
-                সম্পূর্ণ প্রাকৃতিক ও পরিবারের সবার জন্য নিরাপদ পুষ্টিকর
-                স্বাদ।
             </div>
         </div>
 
 
-
-    </section>
-
+    </header>
 </body>
 
 </html>
