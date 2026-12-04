@@ -22,6 +22,8 @@ header {
     background-position: center;
     background-size: cover;
     padding-bottom: 60px;
+    border-bottom:  1px solid #fd6f0a28
+    
 }
 
 .navbar {
@@ -31,7 +33,7 @@ header {
     padding: 17.8px 90px;
     font-size: 20px;
     font-weight: bold;
-    border-bottom: 1px solid #fd6f0a1f;
+    border-bottom: 1px solid #FFE5D9;
 }
 
 .logobox {
@@ -70,6 +72,7 @@ header {
     align-items: center;
     padding: 60px 90px;
     gap: 40px;
+    border: bottom 1px solid #FFE5D9
 }
 
 .hero-text {
@@ -122,9 +125,9 @@ p {
     display: block;
 }
 
-/* =========================================
-   পরের ধাপ: আমাদের ঐতিহ্য (Heritage Section)
-   ========================================= */
+/* 
+   (Heritage Section)
+   */
 
 .heritage {
     padding: 60px 90px;
@@ -186,7 +189,8 @@ p {
     padding: 16px 20px;
     display: flex;
     align-items: center;
-    gap: 14px;
+    gap: 16px;
+   
 }
 
 .point-icon {
@@ -291,9 +295,7 @@ p {
     background-color: #FD6E0A;
     color: #ffffff;
 }
-/* =========================================
-   সিগনেচার কম্বো প্ল্যাটার (Combo Section)
-   ========================================= */
+/* Combo Section */
 
 .combo-section {
     padding: 60px 90px;
@@ -412,4 +414,105 @@ p {
     font-size: 20px;
     font-weight: 700;
     color: #FD6E0A;
+}
+/* =========================================
+   স্পেশাল কম্বো বক্স ও মূল্য তালিকা (Price Table)
+   ========================================= */
+
+.price-section {
+    padding: 60px 90px;
+}
+
+.price-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.price-card {
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 36px;
+}
+
+.table-heading {
+    font-size: 18px;
+    color: #1e1e1e;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.price-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.price-table thead tr {
+    background-color: #fff3eb;
+    border-bottom: 2px solid #FD6E0A;
+}
+
+.price-table th {
+    padding: 14px 16px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #1e1e1e;
+}
+
+.price-table td {
+    padding: 18px 16px;
+    font-size: 14px;
+    color: #444444;
+    border-bottom: 1px solid #f2e8e2;
+    vertical-align: middle;
+}
+
+.hot-tag {
+    background-color: #ffe4e6;
+    color: #e11d48;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 6px;
+    margin-left: 6px;
+}
+
+.old-price {
+    color: #999999;
+    font-size: 13px;
+}
+
+.new-price {
+    color: #FD6E0A;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.table-btn {
+    padding: 6px 16px;
+    background-color: #ffffff;
+    color: #FD6E0A;
+    border: 1px solid #FD6E0A;
+    border-radius: 6px;
+    font-family: "Hind Siliguri", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.table-btn:hover {
+    background-color: #FD6E0A;
+    color: #ffffff;
+}
+
+.delivery-note {
+    margin-top: 18px;
+    background-color: #fdf6f2;
+    padding: 12px 16px;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 13px;
+    color: #555555;
 }
