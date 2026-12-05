@@ -13,7 +13,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap"
         rel="stylesheet">
-        <script src="https://kit.fontawesome.com/1fb4cfd68b.js" crossorigin="anonymous"></script>
+    <script src="https://kit.fontawesome.com/1fb4cfd68b.js" crossorigin="anonymous"></script>
 </head>
 
 <body>
@@ -58,11 +58,11 @@
             <div class="hero-image">
 
                 <img src="./images/hero-platter.svg" alt="banner">
-                
+
 
             </div>
         </div>
-        
+
 
 
     </header>
@@ -77,10 +77,13 @@
                 <div class="heritage-story">
                     <h3>মাটির গন্ধ আর নির্ভেজাল স্বাদের ইতিহাস</h3>
                     <p>
-                        বগুড়ার ঐতিহ্যবাহী মিষ্টির গল্প শুধু রসনা তৃপ্তির নয়, এটি আমাদের সংস্কৃতির অলংকার। ১৯৭০ সাল থেকে মিষ্টিমুখ পরিবারের সদস্যরা স্থানীয় খামারের শতভাগ খাঁটি দুধ আর প্রাকৃতিক উপাদানে তৈরি করে আসছে এই শাহী দই ও ডেজার্ট।
+                        বগুড়ার ঐতিহ্যবাহী মিষ্টির গল্প শুধু রসনা তৃপ্তির নয়, এটি আমাদের সংস্কৃতির অলংকার। ১৯৭০ সাল থেকে
+                        মিষ্টিমুখ পরিবারের সদস্যরা স্থানীয় খামারের শতভাগ খাঁটি দুধ আর প্রাকৃতিক উপাদানে তৈরি করে আসছে এই
+                        শাহী দই ও ডেজার্ট।
                     </p>
                     <p>
-                        আজকের আধুনিক মিষ্টিমুখ ক্যাফেতে আমরা সেই আদি ঐতিহ্যকে নিয়ে এসেছি নতুন আঙ্গিকে—যেখানে আপনি পাবেন ঐতিহ্যবাহী মাটির হাঁড়ির স্বাদ আর আধুনিক ক্যাফের প্রশান্ত পরিবেশ।
+                        আজকের আধুনিক মিষ্টিমুখ ক্যাফেতে আমরা সেই আদি ঐতিহ্যকে নিয়ে এসেছি নতুন আঙ্গিকে—যেখানে আপনি পাবেন
+                        ঐতিহ্যবাহী মাটির হাঁড়ির স্বাদ আর আধুনিক ক্যাফের প্রশান্ত পরিবেশ।
                     </p>
                     <button class="btn">আমাদের মিষ্টির তালিকা দেখুন →</button>
                 </div>
@@ -247,7 +250,7 @@
                     </div>
                 </div>
             </div>
-        
+
         </section>
         <section class="price-section">
             <div class="price-title">
@@ -319,6 +322,142 @@
                 </div>
             </div>
         </section>
+        <section class="booking-section" id="booking">
+            <div class="booking-title">
+                <p class="bld"><span class="color">রিজার্ভেশন ও প্রি-অর্ডার</span></p>
+                <h2 class="section-heading">টেবিল বুক করুন বা উপহার অর্ডার দিন</h2>
+            </div>
+
+            <form class="booking-card" action="#">
+                <!-- ১. info -->
+                <div class="form-box">
+                    <h3 class="form-box-title">
+                        <i class="fa-solid fa-user color"></i> গ্রাহকের প্রাথমিক তথ্য
+                    </h3>
+
+                    <div class="form-row-2">
+                        <div class="input-group">
+                            <label for="fullname">আপনার পূর্ণ নাম *</label>
+                            <input type="text" id="fullname" placeholder="যেমন: মো: তানভীর আহমেদ" required>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="phone">মোবাইল নম্বর *</label>
+                            <input type="tel" id="phone" placeholder="017XXXXXXXX" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row-2">
+                        <div class="input-group">
+                            <label for="email">ইমেইল ঠিকানা</label>
+                            <input type="email" id="email" placeholder="example@gmail.com">
+                        </div>
+
+                        <div class="input-group">
+                            <label for="branch">ক্যাফে ব্রাঞ্চ নির্বাচন করুন *</label>
+                            <select id="branch" required>
+                                <option value="" selected disabled>ব্রাঞ্চ নির্বাচন করুন</option>
+                                <option value="sultanganj">সুলতানগঞ্জ, বগুড়া</option>
+                                <option value="satmatha">সাতমাথা, বগুড়া</option>
+                                <option value="sherpur">শেরপুর রোড, বগুড়া</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ২. booking-->
+                <div class="form-box">
+                    <h3 class="form-box-title">
+                        <i class="fa-solid fa-calendar-days color"></i> রিজার্ভেশন ও বুকিং বিবরণ
+                    </h3>
+
+                    <div class="form-row-3">
+                        <div class="input-group">
+                            <label for="date">তারিখ *</label>
+                            <input type="date" id="date" required>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="time">সময় *</label>
+                            <input type="time" id="time" required>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="guests">অতিথি সংখ্যা *</label>
+                            <input type="number" id="guests" min="1" placeholder="যেমন: 4" required>
+                        </div>
+                    </div>
+
+                    <div class="radio-block">
+                        <p class="radio-label">পছন্দের বসার জায়গা:</p>
+                        <div class="radio-options">
+                            <label class="radio-item">
+                                <input type="radio" name="seating" value="indoor" checked>
+                                <span>ইনডোর এসি লাউঞ্জ</span>
+                            </label>
+
+                            <label class="radio-item">
+                                <input type="radio" name="seating" value="garden">
+                                <span>রুফটপ গার্ডেন সিট</span>
+                            </label>
+
+                            <label class="radio-item">
+                                <input type="radio" name="seating" value="cabin">
+                                <span>ফ্যামিলি প্রাইভেট কেবিন</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- note -->
+                <div class="input-group">
+                    <label for="notes">বিশেষ কোনো অনুরোধ বা মিষ্টির অর্ডার নোট:</label>
+                    <textarea id="notes" rows="4"
+                        placeholder="যেমন: টেবিল ডেকোরেশন লাগবে, অথবা ১ কেজি শাহী দই পার্সেল রেডি রাখবেন..."></textarea>
+                </div>
+
+                <!-- submit btn-->
+                <button type="submit" class="submit-btn">
+                    <i class="fa-solid fa-paper-plane"></i> বুকিং নিশ্চিত করুন
+                </button>
+            </form>
+        </section>
+        <<section class="media-section">
+            <div class="media-title">
+                <p class="bld"><span class="color">আমাদের কিচেন ও লোকেশন</span></p>
+                <h2 class="section-heading">ভিডিও ঝলক ও সহজ যাতায়াত</h2>
+            </div>
+
+            <div class="media-cards">
+                <!-- বাম কার্ড: ভিডিও -->
+                <div class="media-card">
+                    <h3 class="media-card-heading">
+                        <i class="fa-solid fa-circle-play color"></i> লাইভ কিচেন মেকিং ভিডিও
+                    </h3>
+                    <div class="embed-box">
+                        <iframe class="edits" src="https://www.youtube.com/embed/-xlmBoQ4paI"
+                            title="YouTube video player"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+
+                <!-- ডান কার্ড: ম্যাপ -->
+                <div class="media-card">
+                    <h3 class="media-card-heading">
+                        <i class="fa-solid fa-location-dot color"></i> ক্যাফে লোকেশন ম্যাপ
+                    </h3>
+                    <div class="embed-box">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14483.829098047757!2d89.3665!3d24.8481!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39fc54e7e81df44b%3A0x3c91df59b8421b6!2sBogura!5e0!3m2!1sen!2sbd!4v1700000000000"
+                            title="ক্যাফে লোকেশন ম্যাপ" loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+            </section>
+
     </main>
 </body>
 

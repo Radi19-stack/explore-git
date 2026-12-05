@@ -22,8 +22,7 @@ header {
     background-position: center;
     background-size: cover;
     padding-bottom: 60px;
-    border-bottom:  1px solid #fd6f0a28
-    
+    border-bottom: 1px solid #fd6f0a28;
 }
 
 .navbar {
@@ -72,7 +71,7 @@ header {
     align-items: center;
     padding: 60px 90px;
     gap: 40px;
-    border: bottom 1px solid #FFE5D9
+    border-bottom: 1px solid #FFE5D9;
 }
 
 .hero-text {
@@ -125,10 +124,7 @@ p {
     display: block;
 }
 
-/* 
-   (Heritage Section)
-   */
-
+/* (Heritage Section) */
 .heritage {
     padding: 60px 90px;
 }
@@ -190,7 +186,6 @@ p {
     display: flex;
     align-items: center;
     gap: 16px;
-   
 }
 
 .point-icon {
@@ -220,10 +215,8 @@ p {
     color: #666666;
     line-height: 1.5;
 }
-/* =========================================
-   আমাদের স্পেশালিটি (Speciality Section)
-   ========================================= */
 
+/* (Speciality Section) */
 .speciality {
     padding: 60px 90px;
 }
@@ -295,8 +288,8 @@ p {
     background-color: #FD6E0A;
     color: #ffffff;
 }
-/* Combo Section */
 
+/* Combo Section */
 .combo-section {
     padding: 60px 90px;
 }
@@ -319,9 +312,8 @@ p {
     overflow: hidden;
     display: flex;
     flex-direction: column;
-    border:1px solid #fd6f0a5d;
+    border: 1px solid #fd6f0a5d;
 }
-
 
 .combo-img-box {
     background-color: #fdf6f2;
@@ -415,10 +407,8 @@ p {
     font-weight: 700;
     color: #FD6E0A;
 }
-/* =========================================
-   স্পেশাল কম্বো বক্স ও মূল্য তালিকা (Price Table)
-   ========================================= */
 
+/* (Price Table) */
 .price-section {
     padding: 60px 90px;
 }
@@ -515,4 +505,189 @@ p {
     text-align: center;
     font-size: 13px;
     color: #555555;
+}
+
+/* (Booking Section) */
+.booking-section {
+    padding: 60px 90px;
+}
+
+.booking-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.booking-card {
+    max-width: 780px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.form-box {
+    background-color: #fffdfb;
+    border: 1px solid #f7ebe4;
+    border-radius: 12px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.form-box-title {
+    font-size: 16px;
+    color: #1e1e1e;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.form-row-2 {
+    display: flex;
+    gap: 20px;
+}
+
+.form-row-3 {
+    display: flex;
+    gap: 18px;
+}
+
+.input-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.input-group label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #333333;
+}
+
+.input-group input,
+.input-group select,
+.input-group textarea {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1px solid #e5dcd6;
+    border-radius: 8px;
+    background-color: #ffffff;
+    font-family: "Hind Siliguri", sans-serif;
+    font-size: 14px;
+    color: #1e1e1e;
+}
+
+.input-group input:focus,
+.input-group select:focus,
+.input-group textarea:focus {
+    outline: none;
+    border-color: #FD6E0A;
+}
+
+.input-group textarea {
+    resize: vertical;
+}
+
+.radio-block {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.radio-label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #333333;
+}
+
+.radio-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.radio-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    color: #444444;
+    cursor: pointer;
+}
+
+.radio-item input[type="radio"] {
+    accent-color: #FD6E0A;
+    cursor: pointer;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 14px 20px;
+    background-color: #FD6E0A;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-family: "Hind Siliguri", sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    justify-content: center;
+}
+
+.submit-btn:hover {
+    background-color: #e45f00;
+}
+
+/* (Media & Map Section) */
+.media-section {
+    padding: 60px 90px;
+}
+
+.media-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.media-cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 28px;
+}
+
+.media-card {
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 28px;
+    width: 50%;
+}
+
+.media-card-heading {
+    font-size: 18px;
+    color: #1e1e1e;
+    margin-bottom: 18px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.embed-box {
+    width: 100%;
+    height: 300px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.embed-box iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
 }
