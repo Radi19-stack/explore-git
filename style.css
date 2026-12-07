@@ -10,7 +10,7 @@ html {
 
 header[id],
 section[id] {
-    scroll-margin-top: 20px;
+    scroll-margin-top: 85px;
 }
 
 body {
@@ -24,6 +24,21 @@ body {
     color: #FD6E0A;
 }
 
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #faf4f1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 17.8px 90px;
+    font-size: 20px;
+    font-weight: bold;
+    border-bottom: 1px solid #FFE5D9;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+}
+
 header {
     background-color: #faf4f1;
     background-image: url(./images/header_bg.png);
@@ -32,16 +47,6 @@ header {
     background-size: cover;
     padding-bottom: 60px;
     border-bottom: 1px solid #fd6f0a28;
-}
-
-.navbar {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 17.8px 90px;
-    font-size: 20px;
-    font-weight: bold;
-    border-bottom: 1px solid #FFE5D9;
 }
 
 .logobox {
@@ -63,31 +68,14 @@ header {
 }
 
 .menu a {
-    position: relative;
     text-decoration: none;
     color: black;
     font-size: 13px;
     font-weight: 600;
-    transition: color 0.25s ease;
-}
-
-.menu a::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    bottom: -4px;
-    width: 0%;
-    height: 2px;
-    background-color: #FD6E0A;
-    transition: width 0.25s ease;
 }
 
 .menu a:hover {
     color: #FD6E0A;
-}
-
-.menu a:hover::after {
-    width: 100%;
 }
 
 .btn {
@@ -99,24 +87,18 @@ header {
     font-family: "Hind Siliguri", sans-serif;
     font-weight: 600;
     cursor: pointer;
-    transition: transform 0.2s ease, background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
 }
 
 .btn:hover {
     background-color: #e45f00;
-    transform: translateY(-2px);
-    box-shadow: 0 8px 18px rgba(253, 110, 10, 0.22);
-}
-
-.btn:active {
-    transform: translateY(0px) scale(0.98);
+    transform: translateY(-3px);
 }
 
 .hero {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 60px 90px;
+    padding: 24px 90px 60px 90px;
     gap: 40px;
 }
 
@@ -130,14 +112,14 @@ p {
 
 .hero-text p {
     line-height: 1.6;
-    margin-top: 14px;
+    margin-top: 10px;
 }
 
 .bld {
     font-weight: bold;
-    line-height: 1.6;
-    margin-top: 14px;
-    margin-bottom: 10px;
+    line-height: 1.5;
+    margin-top: 0;
+    margin-bottom: 8px;
 }
 
 .text {
@@ -162,17 +144,11 @@ p {
     font-family: "Hind Siliguri", sans-serif;
     font-weight: 600;
     cursor: pointer;
-    transition: transform 0.2s ease, background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
 }
 
 .hero-text .btn2:hover {
     background-color: #fff3eb;
-    transform: translateY(-2px);
-    box-shadow: 0 8px 18px rgba(253, 110, 10, 0.16);
-}
-
-.hero-text .btn2:active {
-    transform: translateY(0px) scale(0.98);
+    transform: translateY(-3px);
 }
 
 .hero-image {
@@ -180,20 +156,10 @@ p {
     flex-shrink: 0;
 }
 
-@keyframes floatPlatter {
-    0%, 100% {
-        transform: translateY(0px);
-    }
-    50% {
-        transform: translateY(-10px);
-    }
-}
-
 .hero-image img {
     width: 100%;
     height: auto;
     display: block;
-    animation: floatPlatter 4s ease-in-out infinite;
 }
 
 .heritage {
@@ -257,7 +223,6 @@ p {
     display: flex;
     align-items: center;
     gap: 16px;
-    transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease, background-color 0.28s ease;
 }
 
 .point-card:hover {
@@ -275,11 +240,6 @@ p {
     justify-content: center;
     align-items: center;
     flex-shrink: 0;
-    transition: transform 0.3s ease;
-}
-
-.point-card:hover .point-icon {
-    transform: scale(1.08) rotate(-4deg);
 }
 
 .point-icon img {
@@ -323,12 +283,11 @@ p {
     display: flex;
     flex-direction: column;
     align-items: center;
-    transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
 }
 
 .item-card:hover {
     transform: translateY(-6px);
-    box-shadow: 0 14px 28px rgba(30, 30, 30, 0.08);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
 }
 
 .item-card img {
@@ -336,7 +295,6 @@ p {
     height: 110px;
     object-fit: contain;
     margin-bottom: 20px;
-    transition: transform 0.3s ease;
 }
 
 .item-card:hover img {
@@ -380,16 +338,12 @@ p {
     font-size: 14px;
     font-weight: 600;
     cursor: pointer;
-    transition: transform 0.2s ease, background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
 }
 
 .order-btn:hover {
     background-color: #FD6E0A;
     color: #ffffff;
-}
-
-.order-btn:active {
-    transform: scale(0.98);
+    transform: translateY(-3px);
 }
 
 .combo-section {
@@ -415,12 +369,11 @@ p {
     display: flex;
     flex-direction: column;
     border: 1px solid #fd6f0a5d;
-    transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
 }
 
 .combo-card:hover {
     transform: translateY(-6px);
-    box-shadow: 0 14px 28px rgba(30, 30, 30, 0.08);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
 }
 
 .combo-img-box {
@@ -437,7 +390,6 @@ p {
     width: 120px;
     height: 120px;
     object-fit: contain;
-    transition: transform 0.3s ease;
 }
 
 .combo-card:hover .combo-img-box img {
@@ -571,21 +523,8 @@ p {
     vertical-align: middle;
 }
 
-.price-table tbody tr {
-    transition: background-color 0.2s ease;
-}
-
 .price-table tbody tr:hover {
     background-color: #fff9f5;
-}
-
-@keyframes softPulse {
-    0%, 100% {
-        transform: scale(1);
-    }
-    50% {
-        transform: scale(1.06);
-    }
 }
 
 .hot-tag {
@@ -597,7 +536,6 @@ p {
     padding: 2px 8px;
     border-radius: 6px;
     margin-left: 6px;
-    animation: softPulse 2s ease-in-out infinite;
 }
 
 .old-price {
@@ -621,18 +559,12 @@ p {
     font-size: 13px;
     font-weight: 600;
     cursor: pointer;
-    transition: transform 0.2s ease, background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
 }
 
 .table-btn:hover {
     background-color: #FD6E0A;
     color: #ffffff;
-    transform: translateY(-2px);
-    box-shadow: 0 8px 18px rgba(253, 110, 10, 0.22);
-}
-
-.table-btn:active {
-    transform: translateY(0px) scale(0.98);
+    transform: translateY(-3px);
 }
 
 .delivery-note {
@@ -777,17 +709,11 @@ p {
     align-items: center;
     gap: 8px;
     justify-content: center;
-    transition: transform 0.2s ease, background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
 }
 
 .submit-btn:hover {
     background-color: #e45f00;
-    transform: translateY(-2px);
-    box-shadow: 0 8px 18px rgba(253, 110, 10, 0.22);
-}
-
-.submit-btn:active {
-    transform: translateY(0px) scale(0.98);
+    transform: translateY(-3px);
 }
 
 .media-section {
@@ -810,12 +736,11 @@ p {
     border-radius: 16px;
     padding: 28px;
     width: 50%;
-    transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
 }
 
 .media-card:hover {
     transform: translateY(-6px);
-    box-shadow: 0 14px 28px rgba(30, 30, 30, 0.08);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
 }
 
 .media-card-heading {
@@ -889,12 +814,12 @@ p {
     align-items: center;
     text-decoration: none;
     font-size: 14px;
-    transition: transform 0.2s ease, background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
 }
 
 .social-icons a:hover {
     background-color: #FD6E0A;
     color: #ffffff;
+    transform: translateY(-3px);
 }
 
 .footer-col {
@@ -948,6 +873,23 @@ p {
     color: #999999;
 }
 
+.menu a,
+.btn,
+.btn2,
+.order-btn,
+.table-btn,
+.submit-btn,
+.social-icons a,
+.item-card,
+.combo-card,
+.point-card,
+.media-card,
+.item-card img,
+.combo-img-box img,
+.price-table tbody tr {
+    transition: 0.3s ease;
+}
+
 @media (max-width: 900px) {
     .navbar,
     .hero,
@@ -965,6 +907,13 @@ p {
     .navbar {
         flex-direction: column;
         gap: 14px;
+        padding-top: 12px;
+        padding-bottom: 12px;
+    }
+
+    header[id],
+    section[id] {
+        scroll-margin-top: 125px;
     }
 
     .menu {
@@ -973,59 +922,34 @@ p {
         gap: 16px;
     }
 
-    /* Smooth transition for links, buttons, and cards */
-.menu a,
-.btn,
-.btn2,
-.order-btn,
-.table-btn,
-.submit-btn,
-.social-icons a,
-.item-card,
-.combo-card,
-.point-card,
-.media-card,
-.item-card img,
-.combo-img-box img {
-    transition: 0.3s ease;
-}
+    .hero,
+    .heritage-box,
+    .speciality-cards,
+    .combo-cards,
+    .media-cards,
+    .footer-top,
+    .form-row-2,
+    .form-row-3 {
+        flex-direction: column;
+    }
 
-/* Navbar links change color smoothly */
-.menu a:hover {
-    color: #FD6E0A;
-}
+    .hero-image,
+    .heritage-story,
+    .heritage-points,
+    .item-card,
+    .combo-card,
+    .media-card,
+    .footer-brand,
+    .footer-col {
+        width: 100%;
+    }
 
-/* Buttons move up slightly on hover */
-.btn:hover,
-.btn2:hover,
-.table-btn:hover,
-.submit-btn:hover {
-    transform: translateY(-3px);
-}
+    .text {
+        font-size: 36px;
+    }
 
-/* Cards lift up with a soft shadow on hover */
-.item-card:hover,
-.combo-card:hover,
-.media-card:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
-}
-
-/* Heritage points slide slightly to the right */
-.point-card:hover {
-    transform: translateX(6px);
-    border-color: #FD6E0A;
-}
-
-/* Product images zoom in slightly when hovering over a card */
-.item-card:hover img,
-.combo-card:hover .combo-img-box img {
-    transform: scale(1.06);
-}
-
-/* Social icons lift up and turn orange */
-.social-icons a:hover {
-    background-color: #FD6E0A;
-    color: #ffffff;
-    transform: translateY(-3px);
+    .price-card {
+        padding: 20px;
+        overflow-x: auto;
+    }
 }
